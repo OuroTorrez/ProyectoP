@@ -2,7 +2,7 @@
 id: T02
 title: Estructura de carpetas y assembly definitions
 milestone: M0 Setup
-status: Por hacer
+status: Hecha
 priority: Alta
 area: Setup
 estimate_hours: 3
@@ -46,9 +46,11 @@ Assets/_Project/
 ```
 
 ## Criterio de listo
-- [ ] Todas las carpetas y `.asmdef` creados en `Assets/_Project/`.
-- [ ] Console de Unity compila sin errores ni warnings de referencias circulares.
-- [ ] `Window → General → Test Runner` detecta el ensamblado `EditMode`.
+- [x] Todas las carpetas y `.asmdef` creados en `Assets/_Project/`.
+- [x] Console de Unity compila sin errores ni warnings de referencias circulares.
+- [x] `Window → General → Test Runner` detecta el ensamblado `EditMode`.
 
 ## Notas
 No mover `Assets/Scenes/MainMenu.unity` hasta actualizar `Build Profiles / Scenes in Build`.
+
+Se crearon los siete ensamblados de juego y el ensamblado EditMode. Unity 6000.7.1f1 compiló una copia del proyecto sin errores de compilación ni referencias circulares. El Test Runner ejecutó 7 pruebas EditMode de carga de ensamblados, todas correctas. Se mantuvo `Assets/Scenes/MainMenu.unity` en su ubicación original.

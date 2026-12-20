@@ -1,0 +1,7 @@
+{
+    "name": "ProyectoP.Audio",
+    "rootNamespace": "ProyectoP.Audio",
+    "references": [
+        "ProyectoP.Core"
+    ]
+}

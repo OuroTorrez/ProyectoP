@@ -1,0 +1,7 @@
+{
+    "name": "ProyectoP.Narrative",
+    "rootNamespace": "ProyectoP.Narrative",
+    "references": [
+        "ProyectoP.Core"
+    ]
+}

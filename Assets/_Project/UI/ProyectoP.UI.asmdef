@@ -1,0 +1,11 @@
+{
+    "name": "ProyectoP.UI",
+    "rootNamespace": "ProyectoP.UI",
+    "references": [
+        "ProyectoP.Core",
+        "ProyectoP.Base",
+        "ProyectoP.Expedition",
+        "ProyectoP.Combat",
+        "ProyectoP.Narrative"
+    ]
+}

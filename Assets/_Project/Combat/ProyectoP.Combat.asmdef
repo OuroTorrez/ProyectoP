@@ -1,0 +1,7 @@
+{
+    "name": "ProyectoP.Combat",
+    "rootNamespace": "ProyectoP.Combat",
+    "references": [
+        "ProyectoP.Core"
+    ]
+}

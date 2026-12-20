@@ -1,0 +1,7 @@
+{
+    "name": "ProyectoP.Base",
+    "rootNamespace": "ProyectoP.Base",
+    "references": [
+        "ProyectoP.Core"
+    ]
+}
