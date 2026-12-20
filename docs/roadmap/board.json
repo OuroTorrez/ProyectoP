@@ -1,0 +1,90 @@
+{
+  "project_name": "Proyecto P",
+  "repo": "OuroTorrez/ProyectoP",
+  "unity_version": "6000.7.1f1",
+  "gdd_version": "2.0.0",
+  "board_version": "1.0.0",
+  "last_updated": "2026-12-20",
+  "statuses": [
+    "Por hacer",
+    "En curso",
+    "Bloqueada",
+    "Hecha"
+  ],
+  "priorities": [
+    "Alta",
+    "Media",
+    "Baja"
+  ],
+  "areas": [
+    "Setup",
+    "Core",
+    "Base",
+    "Expedición",
+    "Combate",
+    "Narrativa",
+    "Arte",
+    "Audio",
+    "UI",
+    "QA"
+  ],
+  "milestones": [
+    {
+      "id": "M0",
+      "name": "M0 Setup",
+      "objective": "Repo y proyecto Unity 6000.7.1f1 listos para trabajar sin fricción",
+      "start_date": "2026-12-21",
+      "due_date": "2027-01-03"
+    },
+    {
+      "id": "M1",
+      "name": "M1 Grid hex",
+      "objective": "Cuadrícula hexagonal isométrica reutilizable con terrenos y cámara",
+      "start_date": "2027-01-04",
+      "due_date": "2027-01-17"
+    },
+    {
+      "id": "M2",
+      "name": "M2 Base",
+      "objective": "Construir con bonos de terreno/adyacencia, producir, investigar, craftear equipo y asignar aldeanos",
+      "start_date": "2027-01-18",
+      "due_date": "2027-02-28"
+    },
+    {
+      "id": "M3",
+      "name": "M3 Expedición",
+      "objective": "Entrenar peleadores, descubrir especiales y recorrer expediciones en ramas con eventos y botín",
+      "start_date": "2027-03-01",
+      "due_date": "2027-03-28"
+    },
+    {
+      "id": "M4",
+      "name": "M4 Combate",
+      "objective": "Combate táctico por turnos con coberturas, habilidades, equipo/consumibles e IA enemiga",
+      "start_date": "2027-03-29",
+      "due_date": "2027-04-25"
+    },
+    {
+      "id": "M5",
+      "name": "M5 Bucle cerrado",
+      "objective": "Base, expedición y combate conectados con barra de amenaza, facciones ocultas y balance",
+      "start_date": "2027-04-26",
+      "due_date": "2027-05-16"
+    },
+    {
+      "id": "M6",
+      "name": "M6 Vertical slice",
+      "objective": "Acto 1 jugable con arte/audio base, menús, playtest y build Windows v0.1",
+      "start_date": "2027-05-17",
+      "due_date": "2027-06-20"
+    }
+  ],
+  "github_project_fields": [
+    "Status",
+    "Hito",
+    "Prioridad",
+    "Área",
+    "Horas est.",
+    "Fecha límite"
+  ]
+}

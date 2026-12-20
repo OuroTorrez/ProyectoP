@@ -1,0 +1,77 @@
+name: Tarea — Proyecto P
+description: Crear una nueva tarea alineada con docs/roadmap/tasks/
+title: "[TXX] Título breve de la tarea"
+labels: ["tarea"]
+body:
+  - type: dropdown
+    id: milestone
+    attributes:
+      label: Hito
+      options:
+        - M0 Setup
+        - M1 Grid hex
+        - M2 Base
+        - M3 Expedición
+        - M4 Combate
+        - M5 Bucle cerrado
+        - M6 Vertical slice
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Setup
+        - Core
+        - Base
+        - Expedición
+        - Combate
+        - Narrativa
+        - Arte
+        - Audio
+        - UI
+        - QA
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridad
+      options:
+        - Alta
+        - Media
+        - Baja
+    validations:
+      required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Horas estimadas
+      placeholder: "4"
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      placeholder: Qué resuelve esta tarea dentro del juego o del pipeline.
+    validations:
+      required: true
+  - type: textarea
+    id: unity_steps
+    attributes:
+      label: Guía paso a paso en Unity
+      placeholder: |
+        1. En Hierarchy: clic derecho -> ...
+        2. En Inspector: Add Component -> ...
+        3. Crear ScriptableObject en Assets/_Project/...
+    validations:
+      required: true
+  - type: textarea
+    id: done_criteria
+    attributes:
+      label: Criterio de listo
+      placeholder: |
+        - [ ] Funciona en Play Mode sin errores en Console
+        - [ ] Tests/verificación manual completados
+    validations:
+      required: true
