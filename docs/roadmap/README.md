@@ -3,14 +3,14 @@
 > **Auto-generado** por `scripts/sync_board.py --rebuild-index` (no edites las tablas a mano; edita los archivos en [`tasks/`](tasks/)).
 
 - **GDD base:** `v2.0.0` · **Unity:** `6000.7.1f1` · **Repo:** `OuroTorrez/ProyectoP`
-- **Progreso total:** **2/42** tareas hechas · **185 h** estimadas · **0 h** reales
+- **Progreso total:** **3/42** tareas hechas · **185 h** estimadas · **0 h** reales
 - **Decisiones abiertas:** ver [DECISIONS.md](DECISIONS.md)
 
 ## Resumen por hito
 
 | Hito | Objetivo | Ventana | Tareas | Hechas | Horas est. | Horas reales |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **M0 Setup** | Repo y proyecto Unity 6000.7.1f1 listos para trabajar sin fricción | `2026-12-21 → 2027-01-03` | 3 | 2 | 7h | 0h |
+| **M0 Setup** | Repo y proyecto Unity 6000.7.1f1 listos para trabajar sin fricción | `2026-12-21 → 2027-01-03` | 3 | 3 | 7h | 0h |
 | **M1 Grid hex** | Cuadrícula hexagonal isométrica reutilizable con terrenos y cámara | `2027-01-04 → 2027-01-17` | 4 | 0 | 15h | 0h |
 | **M2 Base** | Construir con bonos de terreno/adyacencia, producir, investigar, craftear equipo y asignar aldeanos | `2027-01-18 → 2027-02-28` | 10 | 0 | 44h | 0h |
 | **M3 Expedición** | Entrenar peleadores, descubrir especiales y recorrer expediciones en ramas con eventos y botín | `2027-03-01 → 2027-03-28` | 7 | 0 | 31h | 0h |
@@ -26,7 +26,7 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | [T01](tasks/T01-configurar-git-unity.md) | Configurar git y Unity para control de versiones | `Hecha` | Setup | Alta | 2h | `2026-12-27` | — | #1 |
 | [T02](tasks/T02-estructura-carpetas-asmdef.md) | Estructura de carpetas y assembly definitions | `Hecha` | Setup | Alta | 3h | `2026-12-27` | T01 | #2 |
-| [T03](tasks/T03-convenciones-repo-decisiones.md) | Convenciones del repo y decisiones iniciales | `Por hacer` | Setup | Media | 2h | `2027-01-03` | T01 | #3 |
+| [T03](tasks/T03-convenciones-repo-decisiones.md) | Convenciones del repo y decisiones iniciales | `Hecha` | Setup | Media | 2h | `2027-01-03` | T01 | #3 |
 
 ### M1 Grid hex
 

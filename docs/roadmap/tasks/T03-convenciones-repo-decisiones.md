@@ -2,7 +2,7 @@
 id: T03
 title: Convenciones del repo y decisiones iniciales
 milestone: M0 Setup
-status: Por hacer
+status: Hecha
 priority: Media
 area: Setup
 estimate_hours: 2
@@ -34,8 +34,10 @@ docs(roadmap): actualizar estado de T01 a Hecha
 ```
 
 ## Criterio de listo
-- [ ] `README.md` documenta ramas, commits, nombres de assets y enlace a `docs/roadmap/README.md`.
-- [ ] `docs/roadmap/DECISIONS.md` revisado y con responsables/fechas vigentes.
+- [x] `README.md` documenta ramas, commits, nombres de assets y enlace a `docs/roadmap/README.md`.
+- [x] `docs/roadmap/DECISIONS.md` revisado y con responsables/fechas vigentes.
 
 ## Notas
 No bloquea `M1`, pero sí ayuda a mantener orden cuando empiece el código en `T04`.
+
+Convenciones acordadas y documentadas en README. Se revisaron D01–D10 el 2026-12-20. D08–D10 quedan aplazadas y los detalles pendientes de D03 y D07 se ajustarán durante el desarrollo.
