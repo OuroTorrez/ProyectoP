@@ -36,3 +36,13 @@ Los assets propios usan `PascalCase` sin prefijos de tipo. Por ejemplo, `Terreno
 ### C#
 
 Usa `PascalCase` para tipos, métodos y miembros públicos, `camelCase` para parámetros y variables locales, y `_camelCase` para campos privados. Las interfaces llevan el prefijo `I`. El archivo de una clase debe compartir su nombre.
+
+
+### Recursos binarios y publicación
+
+Los recursos de Unity se guardan directamente en Git. El repositorio no requiere Git LFS. Las extensiones binarias habituales están declaradas en `.gitattributes`.
+
+- Mantén cada archivo por debajo de 100 MiB, el límite de GitHub para archivos individuales.
+- Si un recurso supera ese límite, reduce su tamaño o acuerda un almacenamiento externo antes de añadirlo al historial.
+- Conserva los archivos `.meta` junto a sus recursos.
+- Si una rama antigua contiene punteros de Git LFS, actualízala desde `main` y convierte sus recursos antes de integrarla.
