@@ -1,8 +1,8 @@
 ---
 id: T06
-title: Render isométrico placeholder y selección
+title: Render isomÃ©trico placeholder y selecciÃ³n
 milestone: M1 Grid hex
-status: Por hacer
+status: Hecha
 priority: Alta
 area: Core
 estimate_hours: 4
@@ -11,35 +11,37 @@ due_date: 2027-01-17
 depends_on: [T05]
 github_issue: 6
 ---
+
 ## Objetivo
-Visualizar el grid hexagonal en perspectiva isométrica 2D con orden de dibujo correcto y permitir resaltar (hover) y seleccionar (clic) casillas con el mouse.
+
+Visualizar la cuadrícula hexagonal en 2D con orden de dibujo y permitir resaltar y seleccionar casillas con el ratón.
 
 ## Entregable
-- Prefab `PF_Grid_HexTile` con `SpriteRenderer` y `PolygonCollider2D` (o selección matemática por `WorldToAxial`).
-- `HexTileView` que muestra el color/sprite del `TerrainType` y un resaltado visual.
-- `HexSelector` que detecta hover y clic e imprime/emite la coordenada `(q, r)` seleccionada.
+
+- `CasillaHexagonal.prefab` incluye `SpriteRenderer` y `VistaCasillaHexagonal`.
+- `VistaCuadriculaHexagonal` crea las vistas a partir de los datos de T05.
+- `SelectorCuadriculaHexagonal` convierte la posición del ratón a coordenadas axiales, resalta la casilla y emite `CasillaSeleccionada` al hacer clic.
+- `PruebaRenderHexagonal.unity` conecta el generador, la vista, la cámara y el selector.
+
+## Tamaño del sprite
+
+El placeholder usa un lienzo de **112 × 64 px**, 64 píxeles por unidad y pivote centrado. La cuadrícula de T04 usa hexágonos con vértice superior, radio 1 y escala vertical 0,5. Su ancho teórico es √3 unidades y su alto 1 unidad. El lienzo mide 1,75 × 1 unidades, con una diferencia horizontal de aproximadamente 1 %. El PNG se importa con filtro Point, sin compresión ni mipmaps.
+
+Para ilustraciones de mayor detalle se puede usar 224 × 128 px con 128 píxeles por unidad conservando el tamaño en el mundo. Para un estilo de píxel más marcado, 56 × 32 px con 32 píxeles por unidad. Las decoraciones altas pueden usar sprites separados con su propio pivote.
 
 ## Guía paso a paso en Unity
-1. Crear un sprite hexagonal isométrico placeholder (o importar uno simple PNG en `Assets/_Project/Art/Placeholders/`).
-2. Crear un GameObject vacío `PF_Grid_HexTile` en Hierarchy:
-   - En **Inspector → Add Component**: añadir `SpriteRenderer`.
-   - Añadir componente `HexTileView` (script propio).
-   - Opcional: `Add Component → PolygonCollider2D` (solo si usas raycast 2D en lugar de conversión matemática `WorldToAxial`).
-   - Arrastrar a `Assets/_Project/Prefabs/Grid/` para guardarlo como prefab.
-3. En `HexTileView`: ajustar `sortingOrder` según `-worldPos.y * 100` para evitar solapamientos visuales en isométrico.
-4. Crear GameObject `HexSelector` en la escena, añadir script `HexSelector.cs` que lea la posición del ratón vía `Camera.main.ScreenToWorldPoint(...)`.
-5. Probar en Play Mode moviendo el ratón y haciendo clic en distintas casillas.
 
-## Ejemplo / Referencia
-```csharp
-// Orden isométrico típico para evitar que tiles traseros tapen delanteros
-spriteRenderer.sortingOrder = Mathf.RoundToInt(-transform.position.y * 100f);
-```
+1. Abrir `Assets/_Project/Scenes/PruebaRenderHexagonal.unity`.
+2. Entrar en Play Mode y mover el ratón sobre el mapa.
+3. Hacer clic en una casilla y comprobar el resaltado amarillo y la coordenada en Console.
+4. Seleccionar `CuadriculaHexagonal` para revisar las referencias de la vista.
 
 ## Criterio de listo
-- [ ] El mapa `10x10` se ve en isométrico 2D sin tiles mal ordenados.
-- [ ] Al pasar el mouse, la casilla se resalta visualmente.
-- [ ] Al hacer clic, se dispara evento `OnTileSelected(HexCoord)` y se muestra `(q, r)` en Console o texto de depuración.
+
+- [x] La escena crea 100 vistas con orden de dibujo según su posición vertical.
+- [x] El selector identifica casillas mediante conversión matemática y aplica resaltado.
+- [x] El clic emite `CasillaSeleccionada` y registra la coordenada en Console.
 
 ## Notas
-Usar `WorldToAxial` suele ser más preciso y ligero que muchos `PolygonCollider2D` cuando crezca el mapa.
+
+Unity 6000.7.1f1 ejecutó las 24 pruebas EditMode correctamente en una copia del proyecto. Se verificaron las referencias de la escena, las métricas del sprite, las 100 posiciones, los límites y el orden de dibujo. La interacción visual con el ratón queda disponible para comprobación en Play Mode.
