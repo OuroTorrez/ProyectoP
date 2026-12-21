@@ -3,7 +3,7 @@
 > **Auto-generado** por `scripts/sync_board.py --rebuild-index` (no edites las tablas a mano; edita los archivos en [`tasks/`](tasks/)).
 
 - **GDD base:** `v2.0.0` · **Unity:** `6000.7.1f1` · **Repo:** `OuroTorrez/ProyectoP`
-- **Progreso total:** **5/42** tareas hechas · **185 h** estimadas · **0 h** reales
+- **Progreso total:** **6/42** tareas hechas · **185 h** estimadas · **0 h** reales
 - **Decisiones abiertas:** ver [DECISIONS.md](DECISIONS.md)
 
 ## Resumen por hito
@@ -11,7 +11,7 @@
 | Hito | Objetivo | Ventana | Tareas | Hechas | Horas est. | Horas reales |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **M0 Setup** | Repo y proyecto Unity 6000.7.1f1 listos para trabajar sin fricción | `2026-12-21 → 2027-01-03` | 3 | 3 | 7h | 0h |
-| **M1 Grid hex** | Cuadrícula hexagonal isométrica reutilizable con terrenos y cámara | `2027-01-04 → 2027-01-17` | 4 | 2 | 15h | 0h |
+| **M1 Grid hex** | Cuadrícula hexagonal isométrica reutilizable con terrenos y cámara | `2027-01-04 → 2027-01-17` | 4 | 3 | 15h | 0h |
 | **M2 Base** | Construir con bonos de terreno/adyacencia, producir, investigar, craftear equipo y asignar aldeanos | `2027-01-18 → 2027-02-28` | 10 | 0 | 44h | 0h |
 | **M3 Expedición** | Entrenar peleadores, descubrir especiales y recorrer expediciones en ramas con eventos y botín | `2027-03-01 → 2027-03-28` | 7 | 0 | 31h | 0h |
 | **M4 Combate** | Combate táctico por turnos con coberturas, habilidades, equipo/consumibles e IA enemiga | `2027-03-29 → 2027-04-25` | 7 | 0 | 37h | 0h |
@@ -34,7 +34,7 @@
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | [T04](tasks/T04-coordenadas-hexagonales-axiales.md) | Coordenadas hexagonales axiales | `Hecha` | Core | Alta | 4h | `2027-01-10` | T02 | #4 |
 | [T05](tasks/T05-grid-hexagonal-terrenos.md) | Cuadrícula hexagonal y tipos de terreno | `Hecha` | Core | Alta | 4h | `2027-01-10` | T04 | #5 |
-| [T06](tasks/T06-render-isometrico-seleccion.md) | Render isométrico placeholder y selección | `Por hacer` | Core | Alta | 4h | `2027-01-17` | T05 | #6 |
+| [T06](tasks/T06-render-isometrico-seleccion.md) | Render isomÃ©trico placeholder y selecciÃ³n | `Hecha` | Core | Alta | 4h | `2027-01-17` | T05 | #6 |
 | [T07](tasks/T07-camara-pan-zoom.md) | Cámara con pan y zoom | `Por hacer` | Core | Media | 3h | `2027-01-17` | T06 | #7 |
 
 ### M2 Base
