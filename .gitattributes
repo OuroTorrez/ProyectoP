@@ -15,3 +15,4 @@
 # Unity YAML assets
 *.unity merge=unityyamlmerge eol=lf
 *.prefab merge=unityyamlmerge eol=lf
+*.png !text !filter !merge !diff
